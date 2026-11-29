@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schedule>
+    <section name="wednesday_1">
+        <entry key="date">2026-12-02</entry>
+        <entry key="start">09:50</entry>
+        <entry key="end">11:20</entry>
+        <entry key="subject">Основы профессиональной деятельности</entry>
+        <entry key="type">Лекция</entry>
+        <entry key="teacher">Клименков Сергей Викторович</entry>
+        <entry key="room">1404</entry>
+        <entry key="address">Кронверкский пр., д. 49, лит. А</entry>
+    </section>
+    <section name="wednesday_2">
+        <entry key="date">2026-12-02</entry>
+        <entry key="start">11:30</entry>
+        <entry key="end">13:00</entry>
+        <entry key="subject">Информатика</entry>
+        <entry key="type">Лабораторная работа</entry>
+        <entry key="teacher">Жук Иван Александрович</entry>
+        <entry key="room">2110</entry>
+        <entry key="address">Кронверкский пр., д. 49, лит. А</entry>
+        <entry key="note">преподаватель 2</entry>
+    </section>
+    <section name="wednesday_3">
+        <entry key="date">2026-12-02</entry>
+        <entry key="start">13:30</entry>
+        <entry key="end">15:00</entry>
+        <entry key="subject">Информатика</entry>
+        <entry key="type">Лабораторная работа</entry>
+        <entry key="teacher">Жук Иван Александрович</entry>
+        <entry key="room">2110</entry>
+        <entry key="address">Кронверкский пр., д. 49, лит. А</entry>
+        <entry key="note">преподаватель 2</entry>
+    </section>
+    <section name="wednesday_4">
+        <entry key="date">2026-12-02</entry>
+        <entry key="start">15:30</entry>
+        <entry key="end">17:00</entry>
+        <entry key="subject">Программирование</entry>
+        <entry key="type">Лекция</entry>
+        <entry key="teacher">Гаврилов Антон Валерьевич</entry>
+        <entry key="room">1404</entry>
+        <entry key="address">Кронверкский пр., д. 49, лит. А</entry>
+    </section>
+    <section name="saturday_1">
+        <entry key="date">2026-11-28</entry>
+        <entry key="start">20:30</entry>
+        <entry key="end">22:00</entry>
+        <entry key="subject">Социальная история России</entry>
+        <entry key="type">Практика</entry>
+        <entry key="teacher">Сосницкий Дмитрий Александрович</entry>
+        <entry key="note">Консультация</entry>
+        <entry key="format">Дистанционный</entry>
+        <entry key="platform">Zoom</entry>
+    </section>
+</schedule>
